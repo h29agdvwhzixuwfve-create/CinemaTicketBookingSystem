@@ -1,0 +1,18 @@
+Title: CinemaTicketBookingSystem — Python & MySQL Cinema Dashboard
+
+Description:
+Built a cinema management and ticket-booking dashboard using Python, Streamlit, and MySQL.
+
+Key features:
+• Movie, customer, showtime, and ticket management.
+• Live dashboard metrics for movies, customers, bookings, upcoming shows, and revenue.
+• Database-level protection against duplicate seat bookings.
+• Triggers that automatically reject overlapping showtimes.
+• Stored procedures and transactions for safe booking and scheduling.
+• SQL views for calculated end times, ticket details, sales, and revenue reports.
+• Parameterized SQL queries and foreign-key constraints for data integrity.
+
+Technologies: Python, Streamlit, MySQL, SQL, Database Design.
+
+Suggested hashtags:
+#Python #MySQL #Streamlit #SQL #DatabaseDesign #DataAnalytics #SoftwareEngineering
